@@ -15,6 +15,7 @@
     "forge-std": "github:foundry-rs/forge-std#v1.9.4",
     "hardhat": "^3.0.17",
     "mocha": "^11.7.5",
-    "typescript": "~5.8.0"
+    "typescript": "~5.8.0",
+    "solidity-coverage": "^0.8.13"
   }
 }
